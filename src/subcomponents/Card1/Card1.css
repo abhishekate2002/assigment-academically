@@ -1,0 +1,11 @@
+.card1-container{
+    display: flex;
+    width: 547px;
+    min-height: 500px;
+    background-color: #F4F4F4;
+    /* padding-left: 10px; */
+    /* align-self: center; */
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+}

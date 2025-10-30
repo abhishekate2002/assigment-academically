@@ -1,0 +1,74 @@
+.card-holder{
+    display: flex;
+    position: sticky;
+    /* top:40px; */
+    height: 500px;
+    overflow: visible;
+    margin-top: 20px;
+    max-width: 75vw;
+    min-width: 75vw;
+    background-color: white;
+    padding: 40px;
+    border-radius: 80px;
+    align-items: center;
+    /* z-index: 1; */
+    
+
+
+}
+
+.one{
+    bottom:40px;
+    z-index: 3;
+}
+
+.two{
+    bottom:160px;
+    z-index: 2;
+    /* filter: brightness(0.92); */
+}
+.two::before{
+    filter: brightness(0.92);
+}
+.three{
+    bottom:80px;
+    z-index: 1;
+    /* filter: brightness(0.85); */
+}
+ 
+
+.left-sub-container{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding-top: 0px;
+    margin-top: 0px;
+    margin-right: 50px;
+    padding-right: 45px;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    /* margin-top: 10px; */
+}
+.card-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 0px;
+}
+*{
+    color: black;
+}
+.heading{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 0px;
+    font-size: 40px;
+    /* letter-spacing: ; */
+    font-weight: 600    ;
+    padding-right: 50px;
+}
+.subtitle{
+    font-size: 20px;
+    padding-right: 50px;
+    color: #000000d2;
+    font-weight: 500;
+}

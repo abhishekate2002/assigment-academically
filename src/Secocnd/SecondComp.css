@@ -1,0 +1,43 @@
+.profile-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+    border: 2px solid black;
+    width: fit-content;
+    padding: 5px;
+    /* padding-top: 5px; */
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.second-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* horizontally center all children */
+    justify-content: center;  /* vertically center all children */
+    height: 100%;             /* ensure it has height to allow centering */
+}
+.imgprofile{
+    /* display: flex; */
+    /* justify-content: center; */
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+    align-content: flex-end;
+}
+.footer{
+    
+    display: flex;
+    justify-content: center;
+    margin: 60px;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding: 40px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+}
