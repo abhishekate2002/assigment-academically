@@ -1,12 +1,27 @@
-# React + Vite
+# App.jsx
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the main entry component for the React frontend of the Partice project.
 
-Currently, two official plugins are available:
+## Imports
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React & useState (from React)
+- Main App stylesheet (App.css)
+- CardsHolder component (shows the main set of cards/interactions)
+- SecondComp component (testimonial/profile shown at the bottom)
 
-## Expanding the ESLint configuration
+## Component Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+App renders:
+- A flex-column container (`.app`) that centers its content and provides spacing.
+- CardsHolder: primary card set at the top.
+- A `.bott` div at the bottom containing SecondComp, styled for centering and spacing.
+
+## Styling
+
+- See App.css for layout classes controlling widths, colors, centering, and responsive spacing.
+
+## Notes
+
+- Color palette suggestions (F4F4F4, 2353FF, 2353FE) are in header comments for later use.
+- Designed for clean separation of main content and testimonial/profile area.
+- To update testimonials or user images, edit `SecondComp` component.
